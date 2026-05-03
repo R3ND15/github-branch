@@ -1,2 +1,2 @@
 # github-branch
-Hello, i'm rendiandika from main branch.
+Hello, i'm rendiandika from feature/a branch.
